@@ -1,17 +1,16 @@
 # Atlarix Releases
 
-## The private AI workstation for engineering teams
+## The private AI coding agent for any model
 
-**[Atlarix](https://atlarix.dev)** is a desktop agent workstation for macOS, Linux and
-Windows. It plans, builds, reviews, tests and refines — and it keeps notes on your
-codebase, so it gets sharper on your system the longer you use it. It does not replace
-your editor.
+**[Atlarix](https://atlarix.dev)** is a private AI coding agent that plans, builds, reviews
+and tests your code with any model, in a desktop app for macOS, Linux and Windows, your
+terminal, or your editor (VS Code, Cursor, Kiro, Windsurf, Zed and JetBrains IDEs).
 
 **What "private" means here:** your code stays on your machine. Nothing indexes your repo,
-no embeddings are built, no file contents are sent as telemetry, and nothing changes on
-disk without your approval.
+no embeddings are built, no file contents are sent as telemetry. Edits inside your project apply directly and
+Revert undoes them; commands, and writes outside the project, ask before they run.
 
-**Atlarix is free.** Every feature is available to everyone. Start with **Atlarix Auto**,
+**Atlarix costs nothing to download.** Start with **Atlarix Auto**,
 which picks the best AI for each step of the job — no model to choose and no key to set up.
 Or pick a model yourself: **Atlarix Core** (managed, routed through our proxy: not logged,
 not retained), **your own API key** across
@@ -60,7 +59,7 @@ brew install amariahak/atlarix/atlarix                # Homebrew
 npm install -g atlarix                                # npm
 ```
 
-Then run `atlarix` in any project folder. winget (`AmariahAK.AtlarixCLI`) is in review.
+Then run `atlarix` in any project folder. Or `winget install AmariahAK.AtlarixCLI` on Windows.
 
 ## FAQ
 
@@ -72,7 +71,7 @@ reviewer.
 choose a Core model, your own API key (Anthropic, OpenAI, DeepSeek, OpenRouter and many more),
 or a local model through Ollama or LM Studio.
 
-**Is it free?** Every feature is free. You pay only for Atlarix-hosted models (Pro or credit);
+**What does it cost?** The app costs nothing to download. You pay only for Atlarix-hosted models (Pro or credit);
 your own key and local models cost nothing on Atlarix's side.
 
 **Does my code leave my machine?** Not to Atlarix: nothing indexes your repository and no file
