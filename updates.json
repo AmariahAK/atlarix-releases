@@ -59,8 +59,8 @@
     },
     {
       "id": "15.14.0",
-      "title": "Free Auto just works",
-      "body": "Free Atlarix Auto runs your first message with no key and no question. Sub-agents finish their part, the chat keeps up with long answers, and in the CLI you can click to edit.",
+      "title": "Auto on Hobby just works",
+      "body": "Atlarix Auto on Hobby runs your first message with no key and no question. Sub-agents finish their part, the chat keeps up with long answers, and in the CLI you can click to edit.",
       "link": "https://atlarix.dev/changelog",
       "linkLabel": "What's new"
     },
@@ -102,13 +102,13 @@
     {
       "id": "15.2.0",
       "title": "Hand a browser task to Chrome",
-      "body": "Your terminal or app session can now send the Atlarix Chrome extension a job; click its icon to start it and steer it as it works. New accounts get double the free allowance in week one.",
+      "body": "Your terminal or app session can now send the Atlarix Chrome extension a job; click its icon to start it and steer it as it works.",
       "link": "https://www.atlarix.dev/changelog",
       "linkLabel": "What's new"
     },
     {
       "id": "14.45.0",
-      "title": "The app is free, and skills live in your repo",
+      "title": "Every feature on every plan, and skills live in your repo",
       "body": "Every feature is on every plan; Atlarix Core inference is what's metered. Skills are now markdown files in your project's .atlarix/skills/, and a cancelled turn bills only what it produced.",
       "link": "https://www.atlarix.dev/changelog",
       "linkLabel": "What's new"
