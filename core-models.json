@@ -45,22 +45,11 @@
   "auto": {
     "id": "atlarix/auto",
     "label": "Atlarix Auto",
-    "freeWorkingWindowTokens": 200000,
+    "freeWorkingWindowTokens": 260000,
     "chain": [
       {
-        "provider": "openai-shared",
-        "apiModelId": "gpt-5.4-mini",
-        "pool": "mini"
-      },
-      {
-        "provider": "openai-shared",
-        "apiModelId": "gpt-5-mini",
-        "pool": "mini"
-      },
-      {
-        "provider": "openai-shared",
-        "apiModelId": "gpt-5.4",
-        "pool": "large"
+        "provider": "openai",
+        "apiModelId": "gpt-6-luna"
       }
     ],
     "paid": {
