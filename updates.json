@@ -2,6 +2,13 @@
   "version": 1,
   "entries": [
     {
+      "id": "15.25.4",
+      "title": "The Chrome extension works on Hobby",
+      "body": "The side-panel agent runs Auto on your monthly allowance. Files it makes stay with their chat, and relics save as HTML, PDF, image or Markdown.",
+      "link": "https://www.atlarix.dev/changelog",
+      "linkLabel": "What's new"
+    },
+    {
       "id": "15.20.0",
       "title": "Two modes, and edits without cards",
       "body": "Build and Plan replace the three modes. File edits inside your project apply without a card, and Revert still undoes them. The CLI now installs with apt, dnf, pip, Docker and Scoop.",
