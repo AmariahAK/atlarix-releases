@@ -2,6 +2,13 @@
   "version": 1,
   "entries": [
     {
+      "id": "15.26.2",
+      "title": "Silks install what their marketplace lists",
+      "body": "A Claude Code plugin from a marketplace now installs only what its marketplace lists, so document-skills brings the Excel, Word, PowerPoint and PDF skills. See yours with `atlarix silks list`.",
+      "link": "https://www.atlarix.dev/changelog",
+      "linkLabel": "What's new"
+    },
+    {
       "id": "15.26.1",
       "title": "Install silks from marketplaces",
       "body": "Add one with `atlarix silks marketplace add owner/repo`, then browse and install its silks from /silks or Settings › Silks. The model list opens at once, and CLI updates are signed.",
