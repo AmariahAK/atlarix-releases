@@ -2,6 +2,13 @@
   "version": 1,
   "entries": [
     {
+      "id": "15.27.0",
+      "title": "Keep working until it's done",
+      "body": "Type /goal and a condition, like npm test passes: Atlarix keeps going until a separate check confirms it. Pause, resume or clear it any time. Pro is now $20 with $20 of usage.",
+      "link": "https://www.atlarix.dev/blogs/keep-ai-coding-agent-working-until-the-task-is-done",
+      "linkLabel": "How it works"
+    },
+    {
       "id": "15.26.2",
       "title": "Silks install what their marketplace lists",
       "body": "A Claude Code plugin from a marketplace now installs only what its marketplace lists, so document-skills brings the Excel, Word, PowerPoint and PDF skills. See yours with `atlarix silks list`.",
