@@ -5,7 +5,7 @@
     "core-2": "anthropic/claude-sonnet-5-5",
     "core-3": "openai/gpt-6.2-sol",
     "core-4": "anthropic/claude-opus-5-5",
-    "core-5": "openai/gpt-6.2-astra",
+    "core-5": "openai/gpt-6.3-astra",
     "core-6": "anthropic/claude-fable-5-2"
   },
   "webSearch": {
@@ -35,7 +35,7 @@
     },
     "core-5": {
       "provider": "openai",
-      "apiModelId": "gpt-6.2-astra"
+      "apiModelId": "gpt-6.3-astra"
     },
     "core-6": {
       "provider": "anthropic",
@@ -92,7 +92,7 @@
         "astra": [
           {
             "provider": "openai",
-            "apiModelId": "gpt-6.2-astra"
+            "apiModelId": "gpt-6.3-astra"
           }
         ]
       }
@@ -106,7 +106,7 @@
       "xhigh",
       "max"
     ],
-    "gpt-6.2-astra": [
+    "gpt-6.3-astra": [
       "low",
       "medium",
       "high",
