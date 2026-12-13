@@ -2,6 +2,13 @@
   "version": 1,
   "entries": [
     {
+      "id": "15.28.1",
+      "title": "Invite a friend",
+      "body": "Type /invite to get a link. A friend who signs up with it gets $10.00 of credit to use within a week, and you get $10.00 when they first pay. Sub-agents can also start from a copy of your chat.",
+      "link": "https://www.atlarix.dev/blogs/invite-a-friend-to-atlarix",
+      "linkLabel": "How it works"
+    },
+    {
       "id": "15.27.0",
       "title": "Keep working until it's done",
       "body": "Type /goal and a condition, like npm test passes: Atlarix keeps going until a separate check confirms it. Pause, resume or clear it any time. Pro is now $20 with $20 of usage.",
