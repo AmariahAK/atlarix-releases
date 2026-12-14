@@ -2,6 +2,13 @@
   "version": 1,
   "entries": [
     {
+      "id": "15.29.4",
+      "title": "Set a model's limits",
+      "body": "Added your own endpoint? Set its context window and longest reply in the app, the CLI or your editor. Project rules now go straight into every chat, and a silk can stay in one folder.",
+      "link": "https://www.atlarix.dev/changelog",
+      "linkLabel": "What's new"
+    },
+    {
       "id": "15.28.1",
       "title": "Invite a friend",
       "body": "Type /invite to get a link. A friend who signs up with it gets $10.00 of credit to use within a week, and you get $10.00 when they first pay. Sub-agents can also start from a copy of your chat.",
