@@ -2,7 +2,7 @@
   "version": 1,
   "entries": [
     {
-      "id": "15.29.3",
+      "id": "15.29.4",
       "title": "Set a model's limits",
       "body": "Added your own endpoint? Set its context window and longest reply in the app, the CLI or your editor. Project rules now go straight into every chat, and a silk can stay in one folder.",
       "link": "https://www.atlarix.dev/changelog",
