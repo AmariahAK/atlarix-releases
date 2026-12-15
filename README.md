@@ -128,7 +128,7 @@ notes.
 | | |
 | --- | --- |
 | [**Research & benchmarks**](docs/RESEARCH.md) | The Zenodo paper, and where the real benchmark numbers live |
-| [**Contributing**](CONTRIBUTING.md) | Skills, the MCP registry, and what this repo is not |
+| [**Contributing**](CONTRIBUTING.md) | Bug reports, skills and MCP servers (no pull requests) |
 | [**Security policy**](docs/SECURITY.md) | How to report a vulnerability |
 | [**Code of conduct**](CODE_OF_CONDUCT.md) | The rules for Issues and Discussions |
 | [**License**](docs/LICENSE.md) | End-user license agreement |
