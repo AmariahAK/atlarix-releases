@@ -1,0 +1,11 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Report a security vulnerability
+    url: https://github.com/AmariahAK/atlarix-releases/security/advisories/new
+    about: Report it privately, never in a public issue.
+  - name: Questions and ideas
+    url: https://github.com/AmariahAK/atlarix-releases/discussions
+    about: Ask a question or talk through an idea in Discussions.
+  - name: Docs
+    url: https://www.atlarix.dev/docs
+    about: Setup, models, modes and every surface.

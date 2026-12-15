@@ -1,0 +1,29 @@
+name: Feature request
+description: Something Atlarix should do that it doesn't yet.
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: What are you trying to do?
+      description: The job you want done, and where Atlarix gets in the way today.
+    validations:
+      required: true
+  - type: textarea
+    id: idea
+    attributes:
+      label: What would help
+      description: How you'd like it to work. Mention a tool that already does it well, if you know one.
+  - type: dropdown
+    id: surface
+    attributes:
+      label: Where would you use it?
+      multiple: true
+      options:
+        - Desktop app
+        - CLI
+        - atlarix run (CI or scripts)
+        - Editor extension
+        - Chrome extension
+        - Cloud agent
+        - Reviewer
