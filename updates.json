@@ -2,6 +2,13 @@
   "version": 1,
   "entries": [
     {
+      "id": "15.30.0",
+      "title": "Send with Atlarix Auto",
+      "body": "When your own API key is out of credit or rate-limited, one click sends the same message with Atlarix Auto instead. New tips show how to switch models and when to use Atlarix Zenith.",
+      "link": "https://www.atlarix.dev/changelog",
+      "linkLabel": "What's new"
+    },
+    {
       "id": "15.29.4",
       "title": "Set a model's limits",
       "body": "Added your own endpoint? Set its context window and longest reply in the app, the CLI or your editor. Project rules now go straight into every chat, and a silk can stay in one folder.",
