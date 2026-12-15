@@ -23,18 +23,11 @@ infrastructure, and are metered by nobody.
 
 ---
 
-## Latest: 15.12.3
+## What's new
 
-**Cross-session features:** Sessions can now message each other, set each other's mode and
-model, review each other's plans and pending changes, and get notified when a delegated
-task finishes. Fork a session, send it a task, and read its results — all from the CLI,
-the app, VS Code or any ACP editor.
-
-**This release:** Case-insensitive project instructions (`atlarix.md` in any casing),
-proactive image rejection for text-only models, readable peer message previews, and
-Chrome extension compliance fixes.
-
-See the [changelog](https://atlarix.dev/changelog) for the full history.
+The **[latest release](https://github.com/AmariahAK/atlarix-releases/releases/latest)** has
+its notes and every download. The [changelog](https://atlarix.dev/changelog) has the full
+history.
 
 ---
 
@@ -60,6 +53,35 @@ npm install -g atlarix                                # npm
 ```
 
 Then run `atlarix` in any project folder. Or `winget install AmariahAK.AtlarixCLI` on Windows.
+
+### Download a file directly
+
+The desktop app's installers are on [atlarix.dev](https://atlarix.dev) and on the
+[latest release](https://github.com/AmariahAK/atlarix-releases/releases/latest). The CLI's
+files keep the same name in every release, so these links always get the newest one:
+
+| | CLI |
+| --- | --- |
+| macOS (Apple silicon) | [atlarix-cli-darwin-arm64.tar.gz](https://github.com/AmariahAK/atlarix-releases/releases/latest/download/atlarix-cli-darwin-arm64.tar.gz) |
+| macOS (Intel) | [atlarix-cli-darwin-x64.tar.gz](https://github.com/AmariahAK/atlarix-releases/releases/latest/download/atlarix-cli-darwin-x64.tar.gz) |
+| Linux x64 | [.tar.gz](https://github.com/AmariahAK/atlarix-releases/releases/latest/download/atlarix-cli-linux-x64.tar.gz) · [.deb](https://github.com/AmariahAK/atlarix-releases/releases/latest/download/atlarix-cli-linux-x64.deb) · [.rpm](https://github.com/AmariahAK/atlarix-releases/releases/latest/download/atlarix-cli-linux-x64.rpm) · [musl](https://github.com/AmariahAK/atlarix-releases/releases/latest/download/atlarix-cli-linux-x64-musl.tar.gz) |
+| Linux arm64 | [.tar.gz](https://github.com/AmariahAK/atlarix-releases/releases/latest/download/atlarix-cli-linux-arm64.tar.gz) · [.deb](https://github.com/AmariahAK/atlarix-releases/releases/latest/download/atlarix-cli-linux-arm64.deb) · [.rpm](https://github.com/AmariahAK/atlarix-releases/releases/latest/download/atlarix-cli-linux-arm64.rpm) · [musl](https://github.com/AmariahAK/atlarix-releases/releases/latest/download/atlarix-cli-linux-arm64-musl.tar.gz) |
+| Windows x64 | [atlarix-cli-windows-x64.zip](https://github.com/AmariahAK/atlarix-releases/releases/latest/download/atlarix-cli-windows-x64.zip) |
+
+### Verify a download
+
+Every release carries `SHA256SUMS-cli.txt` (the CLI's files) and `SHA256SUMS-release.txt`
+(the desktop `.deb` and `.rpm`, the editor extensions and the Chrome extension), each signed
+with the Atlarix release key. Check the signature with [minisign](https://jedisct1.github.io/minisign/),
+then the file:
+
+```bash
+minisign -Vm SHA256SUMS-cli.txt -P RWQvEpOyicXyz32X6TfFqtgUc+r+L4mdtSskUH4Odaamy79g/bbss9om
+sha256sum --ignore-missing -c SHA256SUMS-cli.txt     # macOS: shasum -a 256 --ignore-missing -c
+```
+
+The CLI checks this signature itself before `atlarix update` installs anything. The macOS
+app is notarized by Apple, and the Microsoft Store build is signed by Microsoft.
 
 ## FAQ
 
@@ -108,6 +130,7 @@ notes.
 | [**Research & benchmarks**](docs/RESEARCH.md) | The Zenodo paper, and where the real benchmark numbers live |
 | [**Contributing**](CONTRIBUTING.md) | Skills, the MCP registry, and what this repo is not |
 | [**Security policy**](docs/SECURITY.md) | How to report a vulnerability |
+| [**Code of conduct**](CODE_OF_CONDUCT.md) | How we treat each other in Issues and Discussions |
 | [**License**](docs/LICENSE.md) | End-user license agreement |
 
 ---

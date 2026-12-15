@@ -1,0 +1,72 @@
+name: Bug report
+description: Something in Atlarix doesn't work the way it should.
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for reporting. A security problem goes to the [security policy](https://github.com/AmariahAK/atlarix-releases/security/policy), not here.
+  - type: dropdown
+    id: surface
+    attributes:
+      label: Where did it happen?
+      multiple: true
+      options:
+        - Desktop app
+        - CLI (atlarix in the terminal)
+        - atlarix run (CI or scripts)
+        - VS Code, Cursor, Kiro or Windsurf extension
+        - Zed or a JetBrains IDE (atlarix acp)
+        - Chrome extension
+        - Cloud agent (GitHub Actions)
+        - Reviewer (pull request reviews)
+        - Website or account
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Atlarix version
+      description: In the app under Settings → About, or from `atlarix --version`.
+      placeholder: "15.29.4"
+    validations:
+      required: true
+  - type: dropdown
+    id: os
+    attributes:
+      label: Operating system
+      options:
+        - macOS (Apple silicon)
+        - macOS (Intel)
+        - Windows
+        - Linux
+        - Doesn't apply (web, reviewer or cloud agent)
+    validations:
+      required: true
+  - type: input
+    id: model
+    attributes:
+      label: Model
+      description: Atlarix Auto, a Core model, your own key (which provider), or a local model.
+      placeholder: "Atlarix Auto"
+  - type: textarea
+    id: what-happened
+    attributes:
+      label: What happened
+      description: What you did, what you expected, and what happened instead.
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      placeholder: |
+        1.
+        2.
+        3.
+  - type: textarea
+    id: logs
+    attributes:
+      label: Error text or logs
+      description: Paste any error message. Remove API keys, tokens and anything private first.
+      render: text
