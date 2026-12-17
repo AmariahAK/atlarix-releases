@@ -2,6 +2,13 @@
   "version": 1,
   "entries": [
     {
+      "id": "15.31.1",
+      "title": "Steadier long sessions",
+      "body": "Long sessions stay on track after a compaction. Invites now open after your first payment. After a checkout, Atlarix tells you whether the payment went through.",
+      "link": "https://www.atlarix.dev/changelog",
+      "linkLabel": "What's new"
+    },
+    {
       "id": "15.30.0",
       "title": "Send with Atlarix Auto",
       "body": "When your own API key is out of credit or rate-limited, one click sends the same message with Atlarix Auto instead. New tips show how to switch models and when to use Atlarix Zenith.",
