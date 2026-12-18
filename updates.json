@@ -2,6 +2,13 @@
   "version": 1,
   "entries": [
     {
+      "id": "15.32.2",
+      "title": "Two-factor sign-in",
+      "body": "Turn on two-factor sign-in. Buy credit in whole dollars, from $10. Design relics show playable frames, and your account page splits spend by CLI, VS Code, other editors and the desktop app.",
+      "link": "https://www.atlarix.dev/changelog",
+      "linkLabel": "What's new"
+    },
+    {
       "id": "15.31.1",
       "title": "Steadier long sessions",
       "body": "Long sessions stay on track after a compaction. Invites now open after your first payment. After a checkout, Atlarix tells you whether the payment went through.",
