@@ -2,6 +2,13 @@
   "version": 1,
   "entries": [
     {
+      "id": "15.33.0",
+      "title": "Low-balance warnings",
+      "body": "Set a credit level and Atlarix warns you, with an optional email, when your credit drops below it. Atlarix in Chrome can now make design relics, and design previews play in the app.",
+      "link": "https://www.atlarix.dev/blogs/low-balance-warning-for-your-ai-coding-agent",
+      "linkLabel": "How it works"
+    },
+    {
       "id": "15.32.2",
       "title": "Two-factor sign-in",
       "body": "Turn on two-factor sign-in. Buy credit in whole dollars, from $10. Design relics show playable frames, and your account page splits spend by CLI, VS Code, other editors and the desktop app.",
