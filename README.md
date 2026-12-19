@@ -71,9 +71,10 @@ files keep the same name in every release, so these links always get the newest 
 ### Verify a download
 
 Every release carries `SHA256SUMS-cli.txt` (the CLI's files) and `SHA256SUMS-release.txt`
-(the desktop `.deb` and `.rpm`, the editor extensions and the Chrome extension), each signed
-with the Atlarix release key. Check the signature with [minisign](https://jedisct1.github.io/minisign/),
-then the file:
+(the desktop app's `.dmg`, `.zip`, `.AppImage`, `.deb`, `.rpm`, `Setup.exe` and `.nupkg`, the
+editor extensions and the Chrome extension), each signed with the Atlarix release key. Older
+releases list only the desktop `.deb` and `.rpm`. Check the signature with
+[minisign](https://jedisct1.github.io/minisign/), then the file:
 
 ```bash
 minisign -Vm SHA256SUMS-cli.txt -P RWQvEpOyicXyz32X6TfFqtgUc+r+L4mdtSskUH4Odaamy79g/bbss9om
