@@ -2,7 +2,7 @@
   "version": 1,
   "entries": [
     {
-      "id": "15.34.0",
+      "id": "15.34.1",
       "title": "Team mode",
       "body": "Your lead model now works with teammates on models it picks. New chats start in Team; Plan and Build work as before. Switch from the mode picker.",
       "link": "https://www.atlarix.dev/blogs/team-mode-ai-coding-agent-teammates-on-different-models",
