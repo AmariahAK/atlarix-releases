@@ -2,6 +2,12 @@
   "version": 1,
   "entries": [
     {
+      "id": "15.36.1",
+      "title": "Your team after a restart, and what it costs",
+      "body": "Quit and reopen, and a chat's teammates are still there for the lead to continue. While a team works, a line shows what it has cost. On Windows, a rare \"disk I/O error\" at start is fixed.",
+      "link": "https://www.atlarix.dev/changelog"
+    },
+    {
       "id": "15.36.0",
       "title": "3D models in relics, and mail",
       "body": "Relics can show a 3D model you turn and zoom. Type /mail to read messages from the Atlarix team. In Team mode, the team and its conversations are still there after a restart.",
