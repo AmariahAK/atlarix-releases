@@ -2,7 +2,7 @@
   "version": 1,
   "entries": [
     {
-      "id": "15.35.0",
+      "id": "15.35.1",
       "title": "Build a plan with a team",
       "body": "Every plan has Build with Team next to Build, and you can comment on any line before it runs. In Team mode, teammates now pass work to each other and pick finished work back up.",
       "link": "https://www.atlarix.dev/blogs/review-ai-coding-agent-plan-before-it-builds",
