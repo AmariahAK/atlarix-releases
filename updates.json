@@ -2,6 +2,12 @@
   "version": 1,
   "entries": [
     {
+      "id": "15.37.2",
+      "title": "PowerShell on Windows, and a new /usage",
+      "body": "On Windows with Git, the agent can also run PowerShell commands. /usage has a new look, with one colour for each model. A chat that is running can't be deleted from another place.",
+      "link": "https://www.atlarix.dev/changelog"
+    },
+    {
       "id": "15.37.0",
       "title": "Fewer questions, safer undo",
       "body": "On Mac and Linux, commands run in a sandbox, so builds and tests start without a question. Reverting a reply is safer, and a chat open in two VS Code views stays the same in both.",
