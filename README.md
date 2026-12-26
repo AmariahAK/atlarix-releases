@@ -1,9 +1,9 @@
 # Atlarix Releases
 
-## The private AI coding agent for any model
+## The private AI coding agent
 
 **[Atlarix](https://atlarix.dev)** is a private AI coding agent that plans, builds, reviews
-and tests your code with any model, in a desktop app for macOS, Linux and Windows, your
+and tests your code in a desktop app for macOS, Linux and Windows, your
 terminal, or your editor (VS Code, Cursor, Kiro, Windsurf, Zed and JetBrains IDEs).
 
 **What "private" means here:** your code stays on your machine. Nothing indexes your repo,
