@@ -6,7 +6,8 @@
     "core-3": "openai/gpt-6.2-sol",
     "core-4": "anthropic/claude-opus-5-6",
     "core-5": "openai/gpt-6.3-astra",
-    "core-6": "anthropic/claude-fable-5-2"
+    "core-6": "anthropic/claude-fable-5-2",
+    "core-7": "moonshotai/kimi-k3.1"
   },
   "webSearch": {
     "core-1": false,
@@ -14,7 +15,8 @@
     "core-3": false,
     "core-4": false,
     "core-5": false,
-    "core-6": false
+    "core-6": false,
+    "core-7": false
   },
   "routing": {
     "core-1": {
@@ -40,6 +42,10 @@
     "core-6": {
       "provider": "anthropic",
       "apiModelId": "claude-fable-5-2"
+    },
+    "core-7": {
+      "provider": "bedrock",
+      "apiModelId": "global.moonshotai.kimi-k3.1"
     }
   },
   "auto": {
@@ -114,6 +120,7 @@
       "max"
     ]
   },
+  "defaultEffort": "medium",
   "proxy": {
     "fallbackUrl": "https://failover.atlarix.dev"
   }
