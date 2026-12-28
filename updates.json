@@ -2,6 +2,12 @@
   "version": 1,
   "entries": [
     {
+      "id": "16.0.1",
+      "title": "Dictation on Mac, and small fixes",
+      "body": "On Mac, the microphone now asks for permission and works. The context meter counts against 300K, and computer use can be switched on for every Atlarix model.",
+      "link": "https://www.atlarix.dev/changelog"
+    },
+    {
       "id": "16.0.0",
       "title": "Chat and Code",
       "body": "Ask in Chat and get the finished file; Code has your folders and team. Atlarix now runs on Atlarix models only, so API keys saved in it are deleted when this version first opens.",
