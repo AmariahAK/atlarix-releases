@@ -2,6 +2,12 @@
   "version": 1,
   "entries": [
     {
+      "id": "16.0.0",
+      "title": "Chat and Code",
+      "body": "Ask in Chat and get the finished file; Code has your folders and team. Atlarix now runs on Atlarix models only, so API keys saved in it are deleted when this version first opens.",
+      "link": "https://www.atlarix.dev/changelog"
+    },
+    {
       "id": "15.37.2",
       "title": "PowerShell on Windows, and a new /usage",
       "body": "On Windows with Git, the agent can also run PowerShell commands. /usage has a new look, with one colour for each model. A chat that is running can't be deleted from another place.",
