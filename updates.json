@@ -2,6 +2,12 @@
   "version": 1,
   "entries": [
     {
+      "id": "16.1.0",
+      "title": "Claude Sonnet and GPT Terra on Hobby",
+      "body": "Pick either one yourself in the model list, on the same monthly allowance as Auto. A second AI now checks each step Atlarix takes on your screen, and Chat draws diagrams.",
+      "link": "https://www.atlarix.dev/changelog"
+    },
+    {
       "id": "16.0.1",
       "title": "Dictation on Mac, and small fixes",
       "body": "On Mac, the microphone now asks for permission and works. The context meter counts against 300K, and computer use can be switched on for every Atlarix model.",
