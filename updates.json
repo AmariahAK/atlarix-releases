@@ -2,6 +2,12 @@
   "version": 1,
   "entries": [
     {
+      "id": "16.1.2",
+      "title": "No more freezes on big files",
+      "body": "A large PDF on the web or a very large edit no longer freezes Atlarix. It also opens Word, Excel and PowerPoint files, from the web and from your project.",
+      "link": "https://www.atlarix.dev/changelog"
+    },
+    {
       "id": "16.1.1",
       "title": "Sonnet and Terra join your team on Hobby",
       "body": "In Team mode on Hobby, the lead can now choose Claude Sonnet or GPT Terra for a teammate by itself. Before, you had to ask for one by name.",
