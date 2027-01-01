@@ -2,6 +2,12 @@
   "version": 1,
   "entries": [
     {
+      "id": "16.2.0",
+      "title": "Plan asks you less",
+      "body": "The second AI now checks commands in Plan first. In VS Code, add files without holding Shift. In the CLI, you can scroll through a whole change before approving it.",
+      "link": "https://www.atlarix.dev/changelog"
+    },
+    {
       "id": "16.1.2",
       "title": "No more freezes on big files",
       "body": "A large PDF on the web or a very large edit no longer freezes Atlarix. It also opens Word, Excel and PowerPoint files, from the web and from your project.",
