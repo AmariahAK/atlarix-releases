@@ -2,6 +2,12 @@
   "version": 1,
   "entries": [
     {
+      "id": "16.2.1",
+      "title": "Connectors ask before they send",
+      "body": "A connected account's tool now shows you what it will send and waits for your yes. Scheduled automations finish the work they start, and one button ends the commands left after Stop.",
+      "link": "https://www.atlarix.dev/changelog"
+    },
+    {
       "id": "16.2.0",
       "title": "Plan asks you less",
       "body": "The second AI now checks commands in Plan first. In VS Code, add files without holding Shift. In the CLI, you can scroll through a whole change before approving it.",
